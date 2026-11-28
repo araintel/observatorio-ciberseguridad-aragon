@@ -224,5 +224,3 @@ Los objetivos se apoyan en la doctrina de seguridad de la **Aragonesa de Servici
    https://www.aragon.es/documents/20127/118732095/Estudio-integro-digitalizacion-CESA.pdf/9971d839-9cde-0345-5782-0837b5fef616?version=1.0&t=1705999811874
 6. **Gobierno de Aragón — Estrategia en materia de Ciberseguridad de la Comunidad Autónoma de Aragón (PDF):**
    https://www.aragon.es/documents/20127/128259993/estrategia_ciberseguridad_cca.pdf/60842baf-6738-b365-3463-88a26e780283?version=1.0&t=1746530444334
-7. **Repositorio referenciado en la publicación (Aragón Data Ciber en GitHub):**
-   https://github.com/aragondataciber/Aragon-Data-Ciber/tree/main *(nota: devolvía 404 en la comprobación de consulta).*
