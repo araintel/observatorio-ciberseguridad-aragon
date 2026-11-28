@@ -141,7 +141,7 @@ El Balance del tercer trimestre de 2026 (enero–septiembre) no estaba publicado
 
 ## 3. Incidentes en la Administración de Aragón — AST.ciber / CCA (2024)
 
-**Fuente:** Aragonesa de Servicios Telemáticos (AST) · Memoria anual 2024 y reportes de medios de comunicación.
+**Fuente:** Aragonesa de Servicios Telemáticos (AST) · Memoria anual 2024.
 
 El Centro de Ciberseguridad de Aragón (AST.ciber, Gobierno de Aragón) registró en 2024 los siguientes indicadores de actividad:
 
@@ -152,7 +152,6 @@ El Centro de Ciberseguridad de Aragón (AST.ciber, Gobierno de Aragón) registr�
 | Alertas de alta criticidad | 18.583 | Subconjunto de las alertas atendidas |
 | Incidentes reportados (CCN-LUCIA) | 716 | Notificados al Centro Criptológico Nacional vía LUCIA |
 | Incidentes de seguridad de cierta importancia | 27 | Ningún incidente crítico directo sobre infraestructura gestionada por AST |
-| Intentos de intrusión / acceso no autorizado | 77.000 | Dato contabilizado según varios medios de comunicación |
 | Intervenciones manuales del CCA | 1.155 | Casos de intento de intrusión que requirieron intervención manual |
 
 ---
