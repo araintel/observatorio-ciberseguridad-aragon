@@ -5,7 +5,7 @@ publisher: "ARAINTEL"
 published_date: "2025-09-21"
 last_modified: "2026-11-29"
 language: "es-ES"
-coverage_years: "2002–2026"
+coverage_years: [2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]
 ---
 
 # Observatorio de Datos de Ciberseguridad de Aragón (Aragón Data Ciber)
@@ -33,7 +33,7 @@ coverage_years: "2002–2026"
    - [2.9 Notas metodológicas](#29-notas-metodológicas)
 3. [Ciberseguridad en la Administración de Aragón — AST (2018–2024)](#3-ciberseguridad-en-la-administración-de-aragón--ast-20182024)
    - [3.1 Indicadores de 2024 (Memoria anual)](#31-indicadores-de-2024-memoria-anual)
-   - [3.2 Indicadores de 2022 (nota de AST de abril de 2023)](#32-indicadores-de-2022-nota-de-ast-de-abril-de-2023)
+   - [3.2 Indicadores de la nota de AST (abril de 2023)](#32-indicadores-de-la-nota-de-ast-abril-de-2023)
    - [3.3 Hitos (2018–2024)](#33-hitos-20182024)
 4. [Dispositivos vulnerables y emprendimiento — INCIBE (2022–2023)](#4-dispositivos-vulnerables-y-emprendimiento--incibe-20222023)
    - [4.1 Dispositivos vulnerables por provincia](#41-dispositivos-vulnerables-por-provincia)
@@ -249,7 +249,7 @@ Hechos conocidos por grupo penal, según la clasificación del Portal Estadísti
 
 ### 2.9 Notas metodológicas
 
-- **Dos productos de Interior.** El Balance de Criminalidad es trimestral y da el año en curso como provisional; el Portal Estadístico publica las series anuales consolidadas. Por eso las cifras pueden no coincidir: el total de Aragón de 2025 es 14.113 en el Balance del cuarto trimestre y 14.140 en el Portal; el de 2022 fue 9.812 en el Balance de ese año y 9.620 una vez consolidado.
+- **Dos productos de Interior.** El Balance de Criminalidad es trimestral y da el año en curso como dato pendiente de consolidar; el Portal Estadístico publica series anuales. Las cifras del Portal para 2022, 2023 y 2024 coinciden con las que da el Balance del año siguiente. Las del propio año pueden cambiar: el total de Aragón de 2022 fue 9.812 en el Balance de ese año y 9.620 en el del año siguiente y en el Portal; el de 2025 es 14.113 en el Balance del cuarto trimestre y 14.140 en el Portal.
 - **Qué usa cada sección.** Las secciones 2.1 a 2.4 y 2.8 salen de los Balances; las secciones 2.5 a 2.7, del Portal.
 - **Cobertura policial.** El Portal advierte que de 2011 a 2014 no incluye datos de la Ertzaintza ni de los Mossos d'Esquadra. Esa nota no afecta a Aragón, donde no actúan esos cuerpos.
 - **Tipologías.** El «fraude informático» del Portal equivale a las «estafas informáticas» del Balance.
@@ -275,7 +275,9 @@ En las memorias de AST de 2013 a 2023 no hemos encontrado recuentos de alertas o
 | Incidentes reportados (CCN-LUCIA) | 716 | Notificados al Centro Criptológico Nacional vía LUCIA |
 | Incidentes de seguridad de cierta importancia | 27 | Ningún incidente crítico directo sobre infraestructura gestionada por AST |
 
-### 3.2 Indicadores de 2022 (nota de AST de abril de 2023)
+### 3.2 Indicadores de la nota de AST (abril de 2023)
+
+La nota se publicó el 3 de abril de 2023, con la entrada en servicio del centro de operaciones de seguridad. Solo dos cifras se refieren expresamente a 2022; el resto llevan el periodo que indica la tabla.
 
 | Indicador | Dato | Periodo |
 | :--- | ---: | :--- |

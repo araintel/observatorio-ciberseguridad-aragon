@@ -499,7 +499,7 @@ def chart_ast():
         ["Indicadores publicados por Aragonesa de Servicios Telemáticos, que opera el centro de",
          "ciberseguridad del Gobierno de Aragón."],
         "Fuente: AST, memorias anuales 2018–2024 y nota del 3 de abril de 2023.",
-        "Indicadores de ciberseguridad de AST en 2024 y 2022 y cronología de hitos entre 2018 y 2024.",
+        "Indicadores de ciberseguridad de AST de la memoria de 2024 y de la nota de abril de 2023, y cronología de hitos entre 2018 y 2024.",
     )
     y = c.top + 12
     tiles(c, y, "2024 · Memoria anual", [
@@ -510,7 +510,7 @@ def chart_ast():
         ("27", ["incidentes de cierta", "importancia,", "ninguno crítico"]),
     ])
     y += 138
-    tiles(c, y, "2022 · Nota de AST", [
+    tiles(c, y, "Nota de AST · Abril de 2023", [
         ("+7 M", ["amenazas frenadas", "por el antiDDoS", "en el último año"]),
         ("+900.000", ["detecciones de", "malware en 2022"]),
         ("≈100.000", ["amenazas externas", "bloqueadas al día"]),
