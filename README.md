@@ -532,4 +532,4 @@ Los objetivos se apoyan en la doctrina de seguridad de la **Aragonesa de Servici
 
 ## 8. Gráficos
 
-Los gráficos de [`graficos/`](graficos/) son SVG con modo claro y oscuro. Se generan con `python3 scripts/graficos.py`, que contiene los mismos datos que este documento; al actualizar una cifra hay que cambiarla en los dos sitios y volver a ejecutar el script.
+Los gráficos de [`graficos/`](graficos/) son SVG con modo claro y oscuro, hechos con los mismos datos que este documento.
